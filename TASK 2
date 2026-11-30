@@ -1,0 +1,50 @@
+<html>
+<head>
+    <title>Chocolate World</title>
+</head>
+<body>
+    <center>
+        <h1>Welcome to Chocolate World</h1>
+        <h2>Sweetness in Every Bite!</h2>
+    </center>
+    <hr>
+    <h2>About Our Shop</h2>
+    <p>
+        Welcome to Chocolate World. We offer delicious chocolates
+        for everyone. Our chocolates are made with love and care.
+    </p>
+    <h2>Our Chocolates</h2>
+    <img src="C:\xampp2\htdocs\Program 1\chocolate.jpg"
+         alt="Chocolate" width="300" height="200">
+    <p>We have different types of chocolates:</p>
+    <ul>
+        <li>Dark Chocolate</li>
+        <li>Milk Chocolate</li>
+        <li>White Chocolate</li>
+        <li>Chocolate Cake</li>
+    </ul>
+    <h2>Chocolate Price List</h2>
+    <ol>
+        <li>Dark Chocolate - Rs. 100</li>
+        <li>Milk Chocolate - Rs. 80</li>
+        <li>White Chocolate - Rs. 120</li>
+    </ol>
+    <h2>Chocolate Song</h2>
+    <audio controls>
+        <source src="C:\xampp2\htdocs\Program 1\music.mp3.wav"type="audio/mpeg">
+    </audio>
+    <h2>Chocolate Making Video</h2>
+    <video width="320" height="240" controls>
+        <source src="C:\xampp2\htdocs\Program 1\video.mp4.mp4"type="video/mp4">
+    </video>
+    <h2>Visit Us</h2>
+    <p>Learn more about chocolates:</p>
+    <a href="https://www.wikipedia.org/wiki/Chocolate">
+        Click here to know about Chocolate
+    </a>
+    <hr>
+    <center>
+        <p>Thank you for visiting Chocolate World!</p>
+    </center>
+</body>
+</html>
